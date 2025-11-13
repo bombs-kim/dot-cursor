@@ -1,0 +1,4 @@
+extensions/
+argv.json
+cli-config.json
+ide_state.json
